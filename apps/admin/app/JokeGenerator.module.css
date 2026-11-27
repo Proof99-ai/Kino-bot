@@ -1,0 +1,21 @@
+.panel { margin-top: 28px; padding: 27px 30px 21px; border: 1px solid #343a30; border-radius: 14px; background: linear-gradient(125deg, #171d17, #12151b 72%); }
+.heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
+.eyebrow { display: flex; align-items: center; gap: 8px; color: #c5f467; font: 500 9px 'DM Mono', monospace; letter-spacing: 1.3px; }
+.eyebrow span { width: 5px; height: 5px; border-radius: 50%; background: #c5f467; }
+.heading h2 { margin: 11px 0 0; color: #f3f4f7; font: 600 21px 'Manrope', sans-serif; letter-spacing: -.5px; }
+.jokeIcon { display: grid; place-items: center; width: 37px; height: 37px; border: 1px solid #394332; border-radius: 11px; color: #c5f467; font-size: 19px; }
+.content { min-height: 79px; padding: 21px 0 16px; }
+.setup { margin: 0; color: #f0f1f3; font: 500 16px/1.6 'DM Sans', sans-serif; }
+.punchline { margin: 8px 0 0; color: #b7c995; font: 400 14px/1.6 'DM Sans', sans-serif; }
+.message, .error { margin: 8px 0; color: #a2a7b3; font: 13px 'DM Mono', monospace; }
+.error { color: #ff9a91; }
+.actions { display: flex; align-items: center; justify-content: space-between; gap: 14px; border-top: 1px solid rgba(255,255,255,.07); padding-top: 15px; }
+.source { color: #747b89; font: 10px 'DM Mono', monospace; }
+.button { display: inline-flex; align-items: center; gap: 8px; border: 1px solid #536245; border-radius: 7px; padding: 9px 13px; background: #20271d; color: #d7f5a1; font: 500 11px 'DM Sans', sans-serif; cursor: pointer; transition: background .2s ease, transform .2s ease; }
+.button:hover:not(:disabled) { background: #2a3523; transform: translateY(-1px); }
+.button:focus-visible { outline: 2px solid #c5f467; outline-offset: 3px; }
+.button:disabled { opacity: .6; cursor: wait; }
+.button span { font-size: 16px; line-height: 10px; }
+.loadingDots { display: inline-block; animation: pulse 1s infinite; }
+@keyframes pulse { 50% { opacity: .3; } }
+@media (max-width: 540px) { .panel { margin-top: 19px; padding: 22px 18px 17px; } .heading h2 { font-size: 18px; } .actions { align-items: flex-start; flex-direction: column; } .button { align-self: flex-end; } }

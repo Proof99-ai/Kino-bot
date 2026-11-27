@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import JokeGenerator from './JokeGenerator';
 
 type Zone = {
   city: string;
@@ -73,6 +74,8 @@ export default function Home() {
           </article>
         ))}
       </section>
+
+      <JokeGenerator />
 
       <footer className="footer">
         <span><span className="live-dot" /> All clocks are in sync</span>

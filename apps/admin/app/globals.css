@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root { color-scheme: dark; --bg: #0b0d12; --panel: #12151d; --line: #222630; --muted: #858b9a; --text: #f3f4f7; --lime: #c5f467; }
+* { box-sizing: border-box; }
+html { min-height: 100%; background: var(--bg); }
+body { margin: 0; color: var(--text); font-family: 'DM Sans', sans-serif; background: radial-gradient(ellipse at 50% 0%, #171d20 0, var(--bg) 48rem); min-height: 100vh; }
+.dashboard { max-width: 1160px; margin: 0 auto; padding: 0 42px 32px; }
+.topbar { height: 82px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,.07); }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font: 800 20px 'Manrope', sans-serif; letter-spacing: -.8px; }
+.brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border: 1px solid #536245; border-radius: 10px; color: var(--lime); font-size: 19px; }
+.brand-dot { color: var(--lime); }
+.topbar-right, .eyebrow { font: 500 10px 'DM Mono', monospace; letter-spacing: 1.4px; color: #a4a9b5; }
+.topbar-right { display: flex; align-items: center; gap: 9px; }
+.live-dot, .eyebrow span { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 12px #c5f46780; }
+.hero { padding: 67px 0 36px; }
+.eyebrow { color: var(--lime); display: flex; align-items: center; gap: 9px; }
+.eyebrow span { width: 5px; height: 5px; }
+h1 { margin: 17px 0 8px; font: 700 clamp(38px, 6vw, 58px)/1.1 'Manrope', sans-serif; letter-spacing: -2.7px; }
+.intro { margin: 0; color: #a2a7b3; font-size: 15px; }
+.date-line { margin-top: 28px; display: flex; align-items: center; gap: 9px; color: #b7bbc5; font: 12px 'DM Mono', monospace; }
+.calendar-icon { color: var(--lime); font-size: 16px; }
+.date-divider { color: #555b67; }
+.clock-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.clock-card { min-height: 190px; position: relative; overflow: hidden; padding: 22px 23px 17px; border: 1px solid var(--line); border-radius: 13px; background: linear-gradient(145deg, #151821, #101219); transition: transform .2s ease, border-color .2s ease; }
+.clock-card:hover { transform: translateY(-3px); border-color: #3b414d; }
+.clock-card.featured { border-color: #48563c; background: linear-gradient(145deg, #1a2119, #11151a 80%); }
+.card-top, .city-info, .card-bottom { display: flex; align-items: center; justify-content: space-between; }
+.city-info { justify-content: flex-start; gap: 11px; }
+.city-pin { width: 34px; height: 34px; display: grid; place-items: center; color: var(--lime); border: 1px solid #343b32; border-radius: 10px; font-size: 21px; }
+.city-info h2 { margin: 0 0 3px; font: 600 14px 'Manrope', sans-serif; }
+.city-info p { margin: 0; color: var(--muted); font-size: 11px; }
+.zone-code { border: 1px solid #2a2e38; border-radius: 5px; padding: 5px 7px; color: #a8adba; font: 10px 'DM Mono', monospace; }
+.clock-time { margin: 22px 0 15px; font: 500 clamp(31px, 4vw, 41px)/1 'DM Mono', monospace; letter-spacing: -2px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.featured .clock-time { color: var(--lime); }
+.card-bottom { border-top: 1px solid rgba(255,255,255,.06); padding-top: 12px; color: #8d93a1; font: 10px 'DM Mono', monospace; }
+.utc-offset { color: #a9aebb; }
+.home-label { position: absolute; top: 0; right: 0; background: var(--lime); padding: 4px 8px; color: #202617; font: 500 8px 'DM Mono', monospace; letter-spacing: 1px; border-radius: 0 12px 0 7px; }
+.footer { display: flex; justify-content: space-between; gap: 12px; padding-top: 26px; color: #777e8d; font: 10px 'DM Mono', monospace; }
+.footer > span:first-child { display: flex; align-items: center; gap: 8px; color: #aeb3be; }
+.footer .live-dot { width: 6px; height: 6px; }
+@media (max-width: 800px) { .clock-grid { grid-template-columns: repeat(2, 1fr); } .dashboard { padding: 0 26px 28px; } }
+@media (max-width: 540px) { .dashboard { padding: 0 18px 24px; } .topbar { height: 68px; } .topbar-right { font-size: 8px; letter-spacing: .8px; } .hero { padding: 52px 0 29px; } h1 { letter-spacing: -1.7px; } .date-line { flex-wrap: wrap; font-size: 10px; } .clock-grid { grid-template-columns: 1fr; gap: 10px; } .clock-card { min-height: 174px; } .clock-time { font-size: 39px; } .footer { flex-direction: column; } }

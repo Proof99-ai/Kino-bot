@@ -1,31 +1,34 @@
 # Taxi-bot
 
-O‘zbekistonga mo‘ljallangan real-vaqt taksi ekotizimi.
+O‘zbekistonga mo‘ljallangan, to‘liq taksi ekotizimi.
 
-## Reja
+## Arxitektura
 
-- Yo‘lovchi va haydovchi mobil ilovalari (Flutter)
-- Admin panel (Next.js)
-- Backend API (NestJS)
-- PostgreSQL va Redis
-- Yandex Maps
-- WebSocket real-vaqt buyurtmalar
-- Naqd va karta to‘lovlari
-- Docker deploy
+- **Backend:** NestJS, REST + WebSocket
+- **Ma’lumotlar:** PostgreSQL + Redis
+- **Mobil:** Flutter — yo‘lovchi va haydovchi
+- **Admin:** Next.js
+- **Xarita:** Yandex Maps
+- **Deploy:** Docker Compose
 
-## Papka tuzilmasi
+## Tuzilma
 
 ```text
 apps/
-  rider-mobile/
-  driver-mobile/
-  admin-web/
-  api/
-packages/
-  shared/
-docker-compose.yml
+  api/          NestJS backend
+  admin/        Next.js admin panel
+  rider/        Flutter yo‘lovchi ilovasi
+  driver/        Flutter haydovchi ilovasi
+packages/shared/ Umumiy modelllar va konfiguratsiya
 ```
 
-## Boshlash
+## Ishga tushirish
 
-Loyiha bosqichma-bosqich yaratilmoqda. Birinchi bosqich: backend API va admin paneletti skeleti.
+```bash
+docker compose up --build
+```
+
+API: `http://localhost:3001`
+Admin: `http://localhost:3000`
+PostgreSQL: `localhost:5432`
+Redis: `localhost:6379`
